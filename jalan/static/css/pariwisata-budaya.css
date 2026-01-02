@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.budaya-hero {
+    height: 100vh;
+    background: url('https://images.tokopedia.net/blog-tokopedia-com/uploads/2018/01/Blog_Judul-Blog-14.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+}
+
+.hero-content p {
+    line-height: 1.7;
+}
+/* HERO TEXT FIX */
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 720px;     
+    padding: 0 20px;      
+}
+
+.hero-content p {
+    margin: 20px auto 0;  
+    line-height: 1.8;
+}
+/* ===== FIX PALING FINAL – TIDAK BISA NGELAWAN ===== */
+
+.about-budaya {
+    width: 100%;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-content {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+
+    text-align: center !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-content h2,
+.about-content p {
+    text-align: center !important;
+}
+
+
+/* SECTION */
+.budaya-section {
+    padding: 80px;
+    text-align: center;
+}
+
+.budaya-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.budaya-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    transform: translateY(40px);
+    opacity: 0;
+    transition: 0.6s ease;
+}
+
+.budaya-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.budaya-card h3 {
+    margin: 20px;
+}
+
+.budaya-card p {
+    padding: 0 20px 30px;
+    color: #555;
+}
+
+.budaya-card.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.card-link {
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+
+.card-link:hover {
+    text-decoration: none;
+}
+
+.card-link h3 {
+    color: #000;
+    margin: 20px;
+}
+
+.card-link p {
+    color: #555;
+}

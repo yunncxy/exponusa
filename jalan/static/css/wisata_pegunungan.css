@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fafafa;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 720px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+}
+
+/* ABOUT */
+.about {
+    max-width: 900px;
+    margin: 90px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #555;
+}
+
+/* CARDS */
+.cards {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .7s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.card p {
+    padding: 0 20px 30px;
+    color: #555;
+}
+
+.card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+

@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pariwisata Petualangan | Explore Nusantara</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/pariwisata_petualangan.css' %}">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Pariwisata Petualangan</h1>
+        <p>
+            Jelajahi tantangan alam Indonesia dari kedalaman goa,
+            puncak gunung, arus sungai, hingga rimba yang penuh misteri.
+        </p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <h2>Petualangan, Tantangan & Keselamatan</h2>
+    <p>
+        Wisata petualangan menawarkan pengalaman eksplorasi alam yang
+        memacu adrenalin, sekaligus memperkenalkan keindahan alam Indonesia.
+        Persiapan, peralatan, dan keselamatan adalah kunci utama.
+    </p>
+</section>
+
+<!-- CARDS -->
+<section class="cards">
+    <h2>Wisata Petualangan Populer</h2>
+
+    <div class="card-grid">
+
+        <!-- Wisata Pegunungan -->
+        <a href="{% url 'wisata_pegunungan' %}" class="card">
+        <img src="https://images.unsplash.com/photo-1752350180629-89eedb2f31cd?fm=jpg&q=60&w=3000">
+        <h3>Wisata Pegunungan</h3>
+        <p>Pendakian gunung dengan panorama alam yang menakjubkan.</p>
+    </a>
+
+        <!--Wisata air -->
+        <a href="{% url 'wisata_air' %}" class="card">
+        <img src="https://i.imgur.com/sg1qbH1.jpeg">
+        <h3>Wisata Air</h3>
+        <p>Arung jeram, snorkeling, dan eksplorasi sungai.</p>
+    </a>
+
+        <!--Wisata udara -->
+        <a href="{% url 'wisata_udara'%}" class="card">
+        <img src="https://ik.imagekit.io/tvlk/blog/2024/08/shutterstock_1563333283.jpg?tr=q-70,c-at_max,w-1000,h-600">
+        <h3>Wisata Udara</h3>
+        <p>Paralayang dan gantole dengan sensasi terbang bebas.</p>
+    </a>
+
+        <!-- wisata hutan -->
+         <a href="{% url 'wisata_hutan' %}" class="card">
+            <img src="https://genpi.id/wp-content/uploads/2021/03/Wisata-Hutan-Indonesia-Foto-Gambar-Hutan-Lumut-Gunung-Singgalang-blog.misteraladin.com_.jpg">
+            <h3>Wisata Hutan</h3>
+            <p>Eksplorasi rimba dan keanekaragaman hayati Indonesia.</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- JS -->
+<script src="{% static 'js/pariwisata_petualangan.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fdfaf6;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://awsimages.detik.net.id/community/media/visual/2017/10/13/107d10b9-5dd6-4c0c-b612-657e7251759f.jpg?w=1200') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* SECTION */
+.kerajinan-section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.kerajinan-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.kerajinan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.kerajinan-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    transform: translateY(40px);
+    opacity: 0;
+    transition: 0.6s ease;
+}
+
+.kerajinan-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.kerajinan-card h3 {
+    margin: 20px;
+    font-size: 20px;
+}
+
+.kerajinan-card p {
+    padding: 0 20px 30px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.kerajinan-card.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.kerajinan-card:hover {
+    transform: translateY(-10px);
+}

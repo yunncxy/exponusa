@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("https://image.idntimes.com/post/20250705/mengapa-banyak-pendaki-gunung-mengalami-hal-mistis_3f496494-f391-4699-af0e-3377b6c72ce4.jpeg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    max-width: 750px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+.about {
+    max-width: 900px;
+    margin: 100px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.cards h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all .8s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+}
+
+.card p {
+    padding: 0 20px 30px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:visited {
+    color: inherit;
+}
+
+a:hover {
+    color: inherit;
+}
+
